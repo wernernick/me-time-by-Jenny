@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>me time by Jenny – Wellnessmassagen in Dietenheim</title>
+  <meta name="description" content="Wellnessmassagen in Dietenheim – Gönn dir eine Auszeit vom Alltag. Wohltuende Massagen, individuell auf dein Wohlbefinden abgestimmt. Von einer ausgebildeten Physiotherapeutin.">
+  <meta name="keywords" content="Wellnessmassage, Massage Dietenheim, Entspannung, Wellness, Physiotherapeutin, me time by Jenny">
+  <meta name="author" content="Jenny Werner-Hinz">
+  <meta property="og:title" content="me time by Jenny – Wellnessmassagen">
+  <meta property="og:description" content="Ankommen. Loslassen. Wohlfühlen. Wohltuende Wellnessmassagen in Dietenheim.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#C4693D">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧡</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="navbar" id="navbar" aria-label="Hauptnavigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="me time – Startseite">me time</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#intro">Über mich</a></li>
+        <li><a href="#angebot">Angebot</a></li>
+        <li><a href="#preise">Preise</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+    <a href="#intro">Über mich</a>
+    <a href="#angebot">Angebot</a>
+    <a href="#preise">Preise</a>
+    <a href="#kontakt">Kontakt</a>
+  </div>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" id="hero">
+    <!-- Decorative Blobs -->
+    <div class="hero-blob hero-blob--1" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob--2" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob--3" aria-hidden="true"></div>
+
+    <!-- Decorative Leaf -->
+    <div class="hero-leaf" aria-hidden="true">
+      <svg viewBox="0 0 200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.7">
+          <!-- Main stem -->
+          <path d="M100 10 C100 10, 98 80, 100 160 C102 240, 100 310, 100 310" stroke="#C4693D" stroke-width="2" fill="none"/>
+          <!-- Left leaves -->
+          <path d="M100 50 C80 35, 45 30, 35 48 C25 66, 55 60, 100 50Z" fill="#C4693D" opacity="0.35"/>
+          <path d="M100 100 C75 80, 35 78, 28 100 C20 122, 60 110, 100 100Z" fill="#C4693D" opacity="0.3"/>
+          <path d="M100 155 C80 138, 50 138, 42 155 C34 172, 65 165, 100 155Z" fill="#C4693D" opacity="0.25"/>
+          <path d="M100 210 C82 195, 58 196, 52 210 C46 224, 70 218, 100 210Z" fill="#C4693D" opacity="0.2"/>
+          <!-- Right leaves -->
+          <path d="M100 75 C120 58, 155 55, 165 73 C175 91, 140 85, 100 75Z" fill="#C4693D" opacity="0.32"/>
+          <path d="M100 128 C125 110, 160 112, 168 130 C176 148, 140 140, 100 128Z" fill="#C4693D" opacity="0.27"/>
+          <path d="M100 182 C118 168, 148 170, 155 185 C162 200, 132 195, 100 182Z" fill="#C4693D" opacity="0.22"/>
+          <path d="M100 240 C115 228, 140 230, 145 242 C150 254, 125 250, 100 240Z" fill="#C4693D" opacity="0.18"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <h1>
+        <span class="hero-name script-text">me time</span>
+        <span class="hero-byline">by Jenny <span class="heart" aria-hidden="true">♥</span></span>
+      </h1>
+      <p class="hero-subtitle">Wellnessmassagen</p>
+      <p class="hero-slogan">Ankommen. Loslassen. Wohlfühlen.</p>
+      <a href="#kontakt" class="btn btn-primary" id="heroCta">Termin vereinbaren</a>
+    </div>
+
+    <!-- Wave Separator: Hero → Intro -->
+    <div class="wave-separator" aria-hidden="true">
+      <svg viewBox="0 0 1440 130" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,80 C240,120 480,40 720,70 C960,100 1200,30 1440,80 L1440,130 L0,130 Z" fill="#FDF5EE"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============================================
+       INTRO SECTION
+       ============================================ -->
+  <section class="intro" id="intro">
+    <div class="container">
+      <div class="intro-inner">
+        <div class="intro-text reveal">
+          <p>
+            Gönn dir eine Auszeit vom Alltag und schenke deinem Körper und Geist einen
+            Moment der Ruhe.
+          </p>
+          <p>
+            In entspannter Atmosphäre erwarten dich wohltuende Wellnessmassagen, individuell
+            auf dein persönliches Wohlbefinden abgestimmt.
+          </p>
+          <div class="intro-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            Wellnessmassagen von einer ausgebildeten Physiotherapeutin.
+          </div>
+        </div>
+
+        <div class="intro-deco reveal reveal-delay-2">
+          <div class="intro-deco-circle">
+            <p>Zeit für dich.<br>Ruhe für<br>deinen Körper.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave Separator: Intro → Angebot -->
+  <div class="wave-separator" aria-hidden="true">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,40 C320,90 640,0 960,50 C1120,70 1320,20 1440,40 L1440,100 L0,100 Z" fill="#FFFAF5"/>
+    </svg>
+  </div>
+
+  <!-- ============================================
+       ANGEBOT SECTION
+       ============================================ -->
+  <section class="angebot" id="angebot">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>Mein Angebot</h2>
+      </div>
+
+      <div class="angebot-grid">
+        <!-- Card 1: Massage -->
+        <div class="angebot-card reveal reveal-delay-1">
+          <div class="angebot-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Massage</h3>
+          <p>
+            Wohltuende Massage für mehr Entspannung, Beweglichkeit und Wohlbefinden.
+          </p>
+        </div>
+
+        <!-- Card 2: Entschlacken & Entstauen -->
+        <div class="angebot-card reveal reveal-delay-2">
+          <div class="angebot-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+              <path d="M12 6v6l4 2"/>
+              <path d="M7 13.4c.6.8 1.5 1.6 2.6 2.1"/>
+              <path d="M14.4 15.5c1.1-.5 2-1.3 2.6-2.1"/>
+            </svg>
+          </div>
+          <h3>Massagen zum Entschlacken & Entstauen</h3>
+          <p>
+            Unterstützen den Lymphfluss und fördern das Wohlbefinden.
+          </p>
+        </div>
+      </div>
+
+      <!-- Quote Block -->
+      <div class="angebot-quote reveal">
+        <p>„Zeit für dich. Ruhe für deinen Körper."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave Separator: Angebot → Preise -->
+  <div class="wave-separator" aria-hidden="true">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C200,20 400,90 720,40 C1040,0 1240,70 1440,40 L1440,100 L0,100 Z" fill="#C4693D"/>
+    </svg>
+  </div>
+
+  <!-- ============================================
+       PREISE SECTION
+       ============================================ -->
+  <section class="preise" id="preise">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>Preise</h2>
+      </div>
+
+      <div class="preise-grid">
+        <div class="preis-card reveal reveal-delay-1">
+          <p class="preis-duration">30 Minuten</p>
+          <p class="preis-amount">40 <span>€</span></p>
+        </div>
+
+        <div class="preis-card reveal reveal-delay-2">
+          <p class="preis-duration">45 Minuten</p>
+          <p class="preis-amount">55 <span>€</span></p>
+        </div>
+      </div>
+
+      <p class="preise-note reveal reveal-delay-3">Alle Preise verstehen sich als Endpreise.</p>
+    </div>
+  </section>
+
+  <!-- Wave Separator: Preise → Kontakt -->
+  <div class="wave-separator" aria-hidden="true">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,50 C360,100 720,10 1080,60 C1260,80 1380,30 1440,50 L1440,100 L0,100 Z" fill="#FDF5EE"/>
+    </svg>
+  </div>
+
+  <!-- ============================================
+       KONTAKT SECTION
+       ============================================ -->
+  <section class="kontakt" id="kontakt">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2 class="script-text">Ich freue mich auf dich!</h2>
+      </div>
+
+      <div class="kontakt-content">
+        <!-- Left: Contact Info -->
+        <div class="kontakt-info">
+          <!-- Termine -->
+          <div class="kontakt-item reveal reveal-delay-1">
+            <div class="kontakt-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <div class="kontakt-item-text">
+              <h4>Termine</h4>
+              <p>Termine nach Vereinbarung.</p>
+            </div>
+          </div>
+
+          <!-- Adresse -->
+          <div class="kontakt-item reveal reveal-delay-2">
+            <div class="kontakt-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div class="kontakt-item-text">
+              <h4>Adresse</h4>
+              <p>Bandgartenreute 4<br>89165 Dietenheim</p>
+            </div>
+          </div>
+
+          <!-- Telefon -->
+          <div class="kontakt-item reveal reveal-delay-3">
+            <div class="kontakt-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <div class="kontakt-item-text">
+              <h4>Telefon</h4>
+              <p><a href="tel:+491623402308">0162 340 2308</a></p>
+              <p class="small">Auch WhatsApp oder SMS möglich</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: CTA Card -->
+        <div class="kontakt-cta reveal reveal-delay-2">
+          <h3>Bereit für deine Auszeit?</h3>
+          <p>Schreib mir einfach per WhatsApp oder ruf mich an – ich freue mich, von dir zu hören!</p>
+          <a href="https://wa.me/491623402308?text=Hallo%20Jenny%2C%20ich%20möchte%20gerne%20einen%20Termin%20für%20eine%20Wellnessmassage%20vereinbaren." class="btn btn-whatsapp" id="whatsappCta" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            WhatsApp schreiben
+          </a>
+          <div style="margin-top: 1rem;">
+            <a href="tel:+491623402308" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Anrufen
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-owner">Inh. Jenny Werner-Hinz</p>
+      <p>
+        © <span id="currentYear"></span> me time by Jenny
+        <span class="footer-heart" aria-hidden="true"> ♥ </span>
+        Alle Rechte vorbehalten.
+      </p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
